@@ -1,4 +1,5 @@
-netDxf.netstandard.csproj
+### netDxf.netstandard.csproj
+
 ```xml
 <Project Sdk="Microsoft.NET.Sdk">
 
@@ -48,3 +49,16 @@ netDxf.netstandard.csproj
 
 </Project>
 ```
+
+### Build
+
+```bash
+dotnet build -c Release netDxf/netDxf.netstandard.csproj
+```
+
+### Pack
+
+```bash
+dotnet pack -c Release netDxf/netDxf.netstandard.csproj
+```
+
